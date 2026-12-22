@@ -1,0 +1,44 @@
+/* Main Navbar */
+.navbar {
+    background-color: white !important;
+    padding: 6px 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Brand */
+.navbar-brand {
+    font-size: 24px;
+    font-weight: 700;
+    color: #222 !important;
+}
+
+/* Navigation Links */
+.navbar-nav .nav-link {
+    font-size: 15px;
+    font-weight: 500;
+    color: #333 !important;
+    padding: 8px 15px !important;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+/* Underline */
+.navbar-nav .nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #f39c12;
+    left: 15px;
+    bottom: 2px;
+    transition: width 0.3s ease;
+}
+
+/* Hover Effect */
+.navbar-nav .nav-link:hover {
+    color: #f39c12 !important;
+}
+
+.navbar-nav .nav-link:hover::after {
+    width: calc(100% - 30px);
+}
